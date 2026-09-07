@@ -422,3 +422,10 @@ class Solution {
 };
 
 -----------------------------------------------------------------------------------------------------------
+Print hello world through class
+class MyClass{
+    public:
+        void display(){
+            cout << "Hello World";
+        }
+};

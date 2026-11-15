@@ -429,3 +429,76 @@ class MyClass{
             cout << "Hello World";
         }
 };
+
+
+-------------------------------------------------------------------------------------------------------------
+
+class MyDeque {
+    // Define member variables / data structure here
+    deque<int> dq;
+
+  public:
+    void addFront(int x) {
+        // code here
+        dq.push_front(x);
+        
+    }
+
+    void addBack(int x) {
+        // code here
+        dq.push_back(x);
+    }
+
+        
+    int removeFront() {
+        // code here
+        if (dq.empty())
+            return -1;
+            
+        int x = dq.front();
+        dq.pop_front();
+        return x;
+    }
+        
+
+    int removeBack() {
+        // code here
+        if(dq.empty())
+            return -1;
+        
+        int x = dq.back();
+        dq.pop_back();
+        return x;
+    }
+
+    int elementAtFront() {
+        // code here
+        if(dq.empty())
+            return -1;
+            
+        return dq.front();
+    }
+
+        
+    int elementAtBack() {
+        // code here
+        if(dq.empty())
+            return -1;
+            
+        return dq.back();
+    }
+        
+
+    bool isEmpty() {
+        // code here
+        if(dq.empty())
+            return true;
+    }
+
+    int size() {
+        // code here
+        return dq.size();
+    }
+};
+
+--------------------------------------------------------------------------------------------------------

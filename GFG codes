@@ -502,6 +502,8 @@ class MyDeque {
 };
 
 --------------------------------------------------------------------------------------------------------
+sort any type of array
+
 class Solution {
   public:
     template <class T>

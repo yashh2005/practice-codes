@@ -512,3 +512,33 @@ class Solution {
     }
 };
 -------------------------------------------------------------------------------------------------------
+method overriding in classes and objects
+
+class Employee {
+    // code here
+    protected:
+    int id;
+    int salary;
+    public:
+    Employee(int id, int salary){
+        this -> id = id;
+        this -> salary = salary;
+    }
+    virtual string getInfo(){
+        return "EmployeeID:" + to_string(id) + " Salary:" + to_string(salary);
+    }
+};
+
+class SalesEmployee : public Employee {
+    // code here
+    int sales = 0;
+    public:
+    SalesEmployee(int id, int salary, int sales = 0) : Employee(id, salary) {
+        this -> sales = sales;
+    }
+    
+    string getInfo() override {
+        return Employee::getInfo() + " Sales:" + to_string(sales);
+    }
+};
+----------------------------------------------------------------------------------------------------

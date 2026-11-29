@@ -542,3 +542,42 @@ class SalesEmployee : public Employee {
     }
 };
 ----------------------------------------------------------------------------------------------------
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    bool x, y;
+    cin >> boolalpha >> x >> y;
+    bool p,q,r,s;
+
+    // code here
+    if(x == true && y == true || x == false && y == false)
+        p = true;
+    if(x == false && y == false)
+        p = false;
+    if(x == true || y == true || x == false || y == false){
+        q = true;
+    }
+    if(x == false && y == false){
+        q = false;
+    }
+    if(x == true){
+        r = false;
+    }
+    else{
+        r = true;
+    }
+    if(y == true){
+        s = false;
+    }
+    else{
+        s = true;
+    }
+
+    cout << (p ? "true" : "false") << " " << (q ? "true" : "false") << " "
+         << (r ? "true" : "false") << " " << (s ? "true" : "false");
+
+    return 0;
+}
+--------------------------------------------------------------------------------------------------

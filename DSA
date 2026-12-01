@@ -478,7 +478,7 @@ T largest(T arr[], int n) {
     return lar;
 }
 ---------------------------------------------------------------------------------------------
-Binary search gfg
+value equal to position search gfg
 class Solution {
   public:
     vector<int> valEqualToPos(vector<int>& arr) {

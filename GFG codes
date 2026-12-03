@@ -619,3 +619,17 @@ class Solution {
     }
 };
 ---------------------------------------------------------------------------------------------------
+using scientific function
+#include <iostream>
+using namespace std;
+
+int main() {
+    // code here
+    double a;
+    cin >> a;
+    
+    std::cout << std::scientific << setprecision(4) << a;
+
+    return 0;
+}
+------------------------------------------------------------------------------------------------

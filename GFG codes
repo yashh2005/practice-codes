@@ -838,3 +838,22 @@ class Solution {
     }
 };
 -------------------------------------------------------------------------------------------------------------------------------------------------
+class Solution {
+  public:
+    vector<int> getMoreAndLess(vector<int> &arr, int target) {
+        // code here
+        int small=0;
+        int greater=0;
+        for(int i=0;i<arr.size();i++){
+            if(arr[i] >= target)
+                greater++;
+            if(arr[i] <= target)
+                small++;
+        }
+        vector<int> ans;
+        ans.push_back(small);
+        ans.push_back(greater);
+        return ans;
+    }
+};
+------------------------------------------------------------------------------------------------------------------------

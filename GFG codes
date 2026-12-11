@@ -872,3 +872,20 @@ class Solution {
     }
 };
 -------------------------------------------------------------------------------------------------------------
+class Solution {
+  public:
+    int minMaxProduct(vector<int> &arr1, vector<int> &arr2) {
+        // code here
+        int min=arr2[0],max=arr1[0];
+        for(int i=0;i<arr1.size();i++){
+            if(arr1[i] > max)
+                max = arr1[i];
+        }
+        for(int i=0;i<arr2.size();i++){
+            if(arr2[i] < min)
+                min = arr2[i];
+        }
+        return min*max;
+    }
+};
+-----------------------------------------------------------------------------------------------

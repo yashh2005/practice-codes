@@ -889,3 +889,29 @@ class Solution {
     }
 };
 -----------------------------------------------------------------------------------------------
+class Solution {
+  public:
+    int isSumPalindrome(int n) {
+        for(int i=1;i<=5;i++){
+            int rev = 0;
+            int num = n;
+            while (num > 0) {
+                rev = rev * 10 + num % 10;
+                num /= 10;
+            }
+            if(n == rev)
+                return n;
+            n += rev;
+            int sum = n;
+            int rev2 = 0;
+            while (sum > 0) {
+                rev2 = rev2 * 10 + sum % 10;
+                sum /= 10;
+            }
+            if(rev2 == n)
+                return n;
+        }
+        return -1;
+    }
+};
+-------------------------------------------------------------------------------------------------------------

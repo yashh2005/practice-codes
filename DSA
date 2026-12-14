@@ -571,3 +571,22 @@ class Solution {
     }
 };
 ----------------------------------------------------------------------------------------------------------------
+Greedy technique
+class Solution {
+  public:
+    int coin(vector<int>& arr) {
+        // code here
+        int j;
+        int start = 0;
+        int end = arr.size() - 1;
+        for(int i = 0;i<arr.size();i++){
+            if(arr[start] > arr[end])
+                start += 1;
+            else
+                end -= 1;
+        j = arr[start];
+        }
+        return j;
+    }
+};
+-----------------------------------------------------------------------------------------------------------------

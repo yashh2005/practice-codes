@@ -959,3 +959,17 @@ class Solution {
     }
 };
 --------------------------------------------------------------------------------------------------------
+class Solution {
+  public:
+    double findArea(double a, double b, double c) {
+        if (a + b > c && a + c > b && b + c > a) {
+            double sp = (a + b + c) / 2.0;
+            double ans = sqrt(sp * (sp - a) * (sp - b) * (sp - c));
+
+            // Truncate to 3 decimal places and return
+            return floor(ans * 1000.0) / 1000.0;
+        }
+        return 0.0;
+    }
+};
+---------------------------------------------------------------------------------------------------------

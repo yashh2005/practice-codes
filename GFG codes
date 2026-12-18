@@ -986,3 +986,19 @@ class Solution {
     }
 };
 ----------------------------------------------------------------------------------------------------------
+class Solution {
+  public:
+    vector<int> addFraction(int num1, int den1, int num2, int den2) {
+        // code here
+        int num = num1 * den2 + num2 * den1;
+        int den = den1 * den2;
+        
+        int g = gcd(num,den);
+        
+        num /= g;
+        den /= g;
+        
+        return {num,den};
+    }
+};
+-----------------------------------------------------------------------------------------------------------

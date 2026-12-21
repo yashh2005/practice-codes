@@ -1,4 +1,17 @@
 
+------------------------------------------------------------------------------------------------------------------
+class Solution {
+  public:
+    long long getSmallestDivNum(long long n) {
+        // code here
+        long long ans = 1;
+        for(int i = 2;i <= n;i++){
+            ans = (ans / gcd(ans, (long long)i)) * i;
+            
+        }
+        return ans;
+    }
+};
 --------------------------------------------------------------------------------------------------------------------
 class Solution {
   public:
